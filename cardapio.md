@@ -27,4 +27,4 @@
 
 ---
 
-Prato do dia: Nhoque ao sugo
+Prato do dia: Lasanha à bolonhesa
