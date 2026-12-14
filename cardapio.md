@@ -27,4 +27,4 @@
 
 ---
 
-Prato do dia: Ravioli de queijo
+Prato do dia: Ravioli de queijo (segunda) e Lasanha à bolonhesa (terça)
