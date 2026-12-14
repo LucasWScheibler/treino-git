@@ -15,6 +15,8 @@
 
 - Tiramisù: R$ 22,00
 - Sorvete de creme: R$ 14,00
+- Petit gâteau: R$ 26,00
+
 
 ## Bebidas
 
