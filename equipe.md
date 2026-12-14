@@ -4,4 +4,3 @@
 |---|---|
 | Dona Branca | Chef de cozinha |
 | Seu Merge | Garçom |
-| Lucas Wessel | Aprendiz de Git |
