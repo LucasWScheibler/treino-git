@@ -20,6 +20,7 @@
 
 - Suco de laranja: R$ 9,00
 - Água com gás: R$ 6,00
+- - Refrigerante: R$ 7,00
 
 ---
 
